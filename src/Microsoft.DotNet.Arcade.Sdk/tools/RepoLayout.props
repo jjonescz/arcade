@@ -48,6 +48,8 @@
     <VisualStudioSetupInsertionPath>$([MSBuild]::NormalizeDirectory('$(VisualStudioSetupOutputPath)', 'Insertion'))</VisualStudioSetupInsertionPath>
     <VisualStudioSetupIntermediateOutputPath>$([MSBuild]::NormalizeDirectory('$(ArtifactsDir)', 'VSSetup.obj', '$(Configuration)'))</VisualStudioSetupIntermediateOutputPath>
     <VisualStudioBuildPackagesDir>$([MSBuild]::NormalizeDirectory('$(VisualStudioSetupOutputPath)', 'DevDivPackages'))</VisualStudioBuildPackagesDir>
+
+    <DefaultItemExcludes>$(DefaultItemExcludes);$(ArtifactsDir)\**</DefaultItemExcludes>
   </PropertyGroup>
 
   <!-- Keep in sync with eng/common/tools NUGET_PACKAGES env var defines. -->
